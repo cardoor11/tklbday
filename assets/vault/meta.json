@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "iterations": 310000,
+  "salt": "aPBtbijAplPAX8jyo6bc4g==",
+  "files": {
+    "letter": {
+      "file": "hu5MqhvEWZHD.bin",
+      "iv": "+paWsaVKC4g+oZuF",
+      "mime": "text/plain",
+      "size": 20
+    },
+    "sideA": {
+      "file": "ITbSRxpYNZsl.bin",
+      "iv": "yaBxKqPM6sZbZN/q",
+      "mime": "audio/wav",
+      "size": 1512060
+    },
+    "sideB": {
+      "file": "nZSxXooARytx.bin",
+      "iv": "OE/YoX4dlYb0/6WJ",
+      "mime": "audio/wav",
+      "size": 2268060
+    }
+  }
+}

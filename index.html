@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#1d1016">
+  <meta name="robots" content="noindex, nofollow">
+  <title>For Tali</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10' shape-rendering='crispEdges'%3E%3Crect width='16' height='10' fill='%232b1a22'/%3E%3Crect x='1' y='1' width='14' height='8' fill='%23e2735e'/%3E%3Crect x='2' y='2' width='12' height='4' fill='%23f6e4c1'/%3E%3Crect x='4' y='3' width='8' height='2' fill='%233c2228'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Press+Start+2P&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="stage"><canvas id="scene" aria-label="A cassette player on a wooden table"></canvas></main>
+
+  <div id="start">
+    <div class="start-inner">
+      <canvas id="logo" width="92" height="58" aria-hidden="true"></canvas>
+      <button id="pressStart" class="blink" type="button">PRESS START</button>
+      <form id="pwForm" hidden autocomplete="off">
+        <label for="pw">ENTER PASSWORD</label>
+        <div class="pw-row">
+          <input id="pw" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+          <button type="submit">OK</button>
+        </div>
+        <p id="pwMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="letter" hidden>
+    <div id="letterBackdrop" class="backdrop"></div>
+    <div id="env" class="env" role="button" aria-label="Open the letter">
+      <img id="envBack" class="env-back" alt="">
+      <div class="env-paper"></div>
+      <img id="envFront" class="env-front" alt="">
+      <div class="env-to">To Tali</div>
+      <img id="envFlap" class="env-flap" alt="">
+      <div class="env-hint">TAP TO OPEN</div>
+    </div>
+    <div id="sheet" class="sheet">
+      <button id="sheetClose" class="sheet-close" type="button" aria-label="Close">X</button>
+      <p id="letterText"></p>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

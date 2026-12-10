@@ -1,0 +1,16 @@
+# Unencrypted source files: never commit these
+private/
+# Reference images (not ours to redistribute)
+*.jpeg
+*.jpg
+*.webp
+.DS_Store
+node_modules/
+.claude/
+
+# Raw source audio: only the encrypted vault gets published
+audio/
+*.mp3
+*.m4a
+*.qta
+*.wav
